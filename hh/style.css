@@ -1,0 +1,410 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: "Fira Sans";
+}
+
+button {
+    border: none;
+}
+
+.header {
+    background-color: #000000;
+    padding: 0px 90px;
+    border-bottom: 2px solid #FEA300;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.logo {
+    width: 140px;
+    height: 50px;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    gap: 61px;
+    color: #FFFFFF;
+    font-size: 20px;
+    letter-spacing: 0%;
+}
+
+.hero {
+    position: relative;
+    background: linear-gradient(#D6F0F6 522px, #99CBE8 423px);
+    height: 1024px;
+}
+
+.img-hero {
+    width: 921px;
+    height: 652px;
+    position: absolute;
+}
+
+.img-hero-rect {
+    width: 319px;
+    height: 26px;
+    top: 100px;
+    right: 78px;
+    position: absolute;
+    background-color: #D6F0F6;
+}
+
+.title {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    right: 90px;
+    top: 114px;
+    gap: 25px;
+}
+
+.more {
+    width: 393px;
+    letter-spacing: 0%;
+    font-size: 36px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.date {
+    font-size: 24px;
+    font-family: 'Fira Sans';
+    letter-spacing: 0%;
+}
+
+.register-btn {
+    background-color: #FEA300;
+    border-radius: 20px;
+    padding: 24px;
+    gap: 10px;
+    width: 393px;
+    color: #FFFFFF;
+    font-weight: 500;
+    font-size: 24px;
+    position: absolute;
+    right: 90px;
+    top: 355px;
+    cursor: pointer;
+}
+
+
+.description {
+    top: 626px;
+    right: 170px;
+    position: absolute;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-family: 'Fira Sans';
+    
+}
+
+.description-itom {
+    margin-bottom: 6px;
+}
+
+.bg {
+
+}
+
+.participation-title {
+    font-weight: 700;
+    font-size: 36px;
+    text-transform: uppercase;
+    color: #ffffff
+}
+
+.participation {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 52px;
+    background-color: #FEA300;
+    padding: 100px 90px 90px 90px;
+}
+
+.participation-title {
+    font-weight: 700;
+    font-size: 36px;
+}
+
+.participation-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cards {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+    height: 100%;
+    flex: 1;
+    padding: 45px 0px;
+    border-radius: 20px;
+    background-color: #ffffff;
+}
+
+.card-title {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+}
+
+.card-title-top {
+    font-weight: 500;
+    font-size: 24px;
+}
+
+.card-title-bottom {
+    font-size: 20xp;
+}
+
+.card-prices {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card-price {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    text-align: center;
+}
+
+.card-price-top {
+    font-weight: 600;
+    font-size: 32px;
+}
+
+.card-price-bottom {
+    font-size: 16px;
+}
+
+.big-card {
+    display: flex;
+    border-radius: 20px;
+    background-color: #ffffff;
+    padding: 36px 0px;
+    gap: 20px;
+}
+ 
+.separator {
+    flex-shrink: 0;
+    height: 378px;
+    width: 1px;
+    background-color: #FEA300;
+}
+
+.info-left,
+.info-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 0px 40px;
+    gap: 40px;
+}
+
+.info-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.info-list > li:not(:last-child) {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.footer {
+    height: 136px;
+    border-top: 2px solid #FEA300;
+}
+
+.footer-top {
+    background-color: #000000;
+    height: 88px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.contacts-footer {
+    display: flex;
+}
+
+.contacts-info{
+    display: flex;
+    flex-direction: column;
+}
+
+.contacts-footer {
+    gap: 40px;
+}
+
+.contacts-name {
+    color: #FFFFFF;
+    font-size: 13px;
+}
+
+.contacts-number {
+    color: #FFFFFF;
+    font-size: 13px;
+}
+
+.contacts-mail {
+    color: #FFFFFF;
+    font-size: 13px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 16px;
+}
+
+
+.content-text-footer-bottom {
+    color: #000000;
+    font-size: 10px;
+    letter-spacing: 0%;
+    margin-left: 36px;
+    margin-right: 36px;
+    display: flex;
+}
+
+.slash-text-footer-bottom {
+    gap: 8px;
+    color: #000000;
+    font-size: 10px;
+    letter-spacing: 0%;
+    display: flex;
+}
+
+.slash-footer-bottom {
+    color: #2B9CCF;
+    font-weight: 900;
+}
+
+.modal-section{
+    display: none;
+    position: fixed;
+    background-color: rgba(0, 0, 0, 0.6);
+    left: 0;
+    top: 0;
+    z-index: 1;
+    overflow: auto;
+    width: 100%;
+    height: 100vh;
+}
+
+.modal {margin-top: 20vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-container {
+    width: 620px;
+    border-radius: 20px;
+    background-color: #FFFFFF;
+    padding: 50px 60px;
+    gap: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.modal-title-name {
+    font-family: 'Fira Sans';
+    font-size: 32px;
+    color: #000000;
+    display: flex;
+    justify-content: center;
+}
+
+.modal-form {
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-form-input {
+    font-family: 'Inter';
+    border: none;
+    padding: 20px 10px;
+    border-bottom: 1px solid #000000;
+    font-size: 18px;
+}
+
+input::placeholder {
+    color: #858585;
+}
+
+.modal-approval-btn {
+    gap: 16px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.approval {
+    gap: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.approval-state {
+    border-radius: 100px;
+    padding: 11px;
+}
+
+.state {
+    width: 18px;
+    height: 18px;
+    border-radius: 2px;
+    background-color: #000000;
+}
+
+.approval-text {
+    font-family: 'Inter';
+    font-size: 12px;
+    color: #000000;
+    width: 408px;
+}
+
+.modal-btn {
+    width: 452px;
+    gap: 10px;
+    border-radius: 16px;
+    padding: 24px;
+    background-color: #FEA300;
+    color: #FFFFFF;
+    font-size: 24px;
+    font-family: 'Fira Sans';
+    font-weight: 500;
+    cursor: pointer;
+}
